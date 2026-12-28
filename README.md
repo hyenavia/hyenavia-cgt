@@ -14,7 +14,7 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 ### Cara Pasang di PC
 
 **Opsi 1 — Lewat Mallow (Direkomendasikan)**
-1. [Download Mallow](https://github.com/hyenavia/hyenavia-cgt/releases/latest) dan jalankan aplikasinya.
+1. [Download Mallow](https://github.com/hyenavia/hyenavia-cgt/releases/latest/download/Mallow.exe) dan jalankan aplikasinya.
 2. Pasang atau update `- Hyenavia Loader CGT.lua` ke folder `scripts/` langsung dengan 1 klik dari Mallow.
 3. Buka CreativeGrowtopia **v1.55+** → **Dev Menu > Executor**.
 4. Pilih `- Hyenavia Loader CGT.lua` lalu klik **Run/Execute**.
@@ -74,7 +74,7 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 ### PC Installation
 
 **Option 1 — Via Mallow (Recommended)**
-1. [Download Mallow](https://github.com/hyenavia/hyenavia-cgt/releases/latest) and open it.
+1. [Download Mallow](https://github.com/hyenavia/hyenavia-cgt/releases/latest/download/Mallow.exe) and open it.
 2. Install or update `- Hyenavia Loader CGT.lua` into your `scripts/` folder in 1 click directly from Mallow.
 3. Open CreativeGrowtopia **v1.55+** → **Dev Menu > Executor**.
 4. Select `- Hyenavia Loader CGT.lua` and click **Run/Execute**.
