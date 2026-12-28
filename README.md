@@ -1,13 +1,126 @@
 # Hyenavia Scripts (CreativeGrowtopia)
 
-Koleksi script gratis CreativeGrowtopia (Lua 5.4 v1.55+) oleh **Hyenavia**.
+Koleksi script gratis CreativeGrowtopia (**Lua 5.4, v1.55+**) oleh **Hyenavia**.
+Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 
-## Cara Pasang
+[Bahasa Indonesia](#bahasa-indonesia) · [English](#english)
+
+---
+
+## Bahasa Indonesia
+
+> **Penting (Android):** File `.lua` **bukan** file arsip (`.zip`/`.rar`). Jangan buka atau ekstrak di ZArchiver agar tidak muncul **"Arsip rusak"**. Anda juga **tidak perlu** membuka folder `Android/data/com.iprogramincpp.gtrecomp` yang terkena **"Access is denied"** — cukup gunakan metode **Mini Bootstrap** di bawah.
+
+### Cara Pasang di PC
+
+**Opsi 1 — Lewat Mallow (Direkomendasikan)**
+1. [Download Mallow](https://github.com/hyenavia/hyenavia-cgt/releases/latest) dan jalankan aplikasinya.
+2. Pasang atau update `- Hyenavia Loader CGT.lua` ke folder `scripts/` langsung dengan 1 klik dari Mallow.
+3. Buka CreativeGrowtopia **v1.55+** → **Dev Menu > Executor**.
+4. Pilih `- Hyenavia Loader CGT.lua` lalu klik **Run/Execute**.
+5. Pilih script yang diinginkan, lalu klik **Launch Script**.
+
+**Opsi 2 — Manual**
 1. Download `- Hyenavia Loader CGT.lua` dari repository ini.
-2. Masukkan ke folder `scripts/` CreativeGrowtopia.
-3. Jalankan Loader di dalam game, pilih script yang diinginkan, lalu klik **Launch Script**.
+2. Masukkan ke folder `scripts/` milik CreativeGrowtopia (sebelah `CreativeGrowtopia.exe`).
+3. Buka **Dev Menu > Executor**, pilih `- Hyenavia Loader CGT.lua`, lalu klik **Run/Execute**.
+4. Pilih script yang diinginkan, lalu klik **Launch Script**.
 
-## Catatan
+### Cara Pasang di Android (Copy-Paste Mini Bootstrap)
+
+1. Salin kode **Mini Bootstrap** di bawah ini:
+   ```lua
+   -- Hyenavia Loader Bootstrap (Android / Copy-Paste)
+   if __hyenavia_boot then return end
+   __hyenavia_boot = true
+   if type(MakeRequest) ~= "function" or type(RunThread) ~= "function" then
+     LogToConsole("`4[Hyenavia] Requires CGT v1.55+ (MakeRequest & RunThread).")
+     return
+   end
+   LogToConsole("`9[Hyenavia] Downloading latest Loader...")
+   local r = MakeRequest("https://raw.githubusercontent.com/hyenavia/hyenavia-cgt/main/-%20Hyenavia%20Loader%20CGT.lua", "GET", {}, "", 15000)
+   if r and not r.error and r.status == 200 and type(r.content) == "string" and #r.content > 0 then
+     local ok, err = RunThread(r.content, "Hyenavia Loader")
+     if not ok then LogToConsole("`4[Hyenavia] Launch failed: " .. tostring(err)) end
+   else
+     LogToConsole("`4[Hyenavia] Download failed (status=" .. tostring(r and r.status or 0) .. ")")
+   end
+   ```
+2. Buka CreativeGrowtopia **v1.55+** → **Dev Menu > Executor**.
+3. Tap **`+ Create New`** → **`Paste`**.
+4. Tap **`Save As`** lalu beri nama `Hyenavia Loader.lua`.
+5. Tap **`Run/Execute`** — jendela **Hyenavia Loader** terbuka otomatis. Pilih script yang diinginkan lalu tap **Launch Script**.
+6. Untuk pemakaian berikutnya, cukup pilih `Hyenavia Loader.lua` di daftar kiri Executor lalu tap **`Run/Execute`** (otomatis mengunduh Loader terbaru, tidak perlu copas ulang).
+
+### Troubleshooting
+
+| Masalah | Penyebab & Solusi |
+|---|---|
+| ZArchiver menampilkan **"Arsip rusak"** | File `.lua` bukan `.zip`/`.rar`. Jangan dibuka atau diekstrak di ZArchiver; gunakan metode Mini Bootstrap di atas. |
+| `Android/data/com.iprogramincpp.gtrecomp` **"Access is denied"** | Batasan keamanan penyimpanan Android 11+. Tidak perlu akses folder tersebut — cukup tempel Mini Bootstrap langsung di Executor CGT. |
+| Muncul error `MakeRequest` / `RunThread` / `Sha256` unavailable | Update CreativeGrowtopia ke versi **v1.55+** (Lua 5.4). |
+
+### Catatan
 - Seluruh script berjalan langsung dari cloud (tanpa cache source lokal).
 - Pengaturan akun (`cfg_*` / `wh_*`) tetap tersimpan aman secara lokal per akun.
 - Folder `assets/` digunakan untuk gambar embed Discord Webhook.
+
+---
+
+## English
+
+> **Important (Android):** A `.lua` file is **not** an archive (`.zip`/`.rar`). Do not open or extract it in ZArchiver, or you will see **"Corrupt archive"** (*"Arsip rusak"*). You also **do not** need access to `Android/data/com.iprogramincpp.gtrecomp` (**"Access is denied"**) — use the **Mini Bootstrap** method below instead.
+
+### PC Installation
+
+**Option 1 — Via Mallow (Recommended)**
+1. [Download Mallow](https://github.com/hyenavia/hyenavia-cgt/releases/latest) and open it.
+2. Install or update `- Hyenavia Loader CGT.lua` into your `scripts/` folder in 1 click directly from Mallow.
+3. Open CreativeGrowtopia **v1.55+** → **Dev Menu > Executor**.
+4. Select `- Hyenavia Loader CGT.lua` and click **Run/Execute**.
+5. Pick the script you want and click **Launch Script**.
+
+**Option 2 — Manual**
+1. Download `- Hyenavia Loader CGT.lua` from this repository.
+2. Place it inside CreativeGrowtopia's `scripts/` folder (next to `CreativeGrowtopia.exe`).
+3. Open **Dev Menu > Executor**, select `- Hyenavia Loader CGT.lua`, and click **Run/Execute**.
+4. Pick the script you want and click **Launch Script**.
+
+### Android Installation (Copy-Paste Mini Bootstrap)
+
+1. Copy the **Mini Bootstrap** snippet below:
+   ```lua
+   -- Hyenavia Loader Bootstrap (Android / Copy-Paste)
+   if __hyenavia_boot then return end
+   __hyenavia_boot = true
+   if type(MakeRequest) ~= "function" or type(RunThread) ~= "function" then
+     LogToConsole("`4[Hyenavia] Requires CGT v1.55+ (MakeRequest & RunThread).")
+     return
+   end
+   LogToConsole("`9[Hyenavia] Downloading latest Loader...")
+   local r = MakeRequest("https://raw.githubusercontent.com/hyenavia/hyenavia-cgt/main/-%20Hyenavia%20Loader%20CGT.lua", "GET", {}, "", 15000)
+   if r and not r.error and r.status == 200 and type(r.content) == "string" and #r.content > 0 then
+     local ok, err = RunThread(r.content, "Hyenavia Loader")
+     if not ok then LogToConsole("`4[Hyenavia] Launch failed: " .. tostring(err)) end
+   else
+     LogToConsole("`4[Hyenavia] Download failed (status=" .. tostring(r and r.status or 0) .. ")")
+   end
+   ```
+2. Open CreativeGrowtopia **v1.55+** → **Dev Menu > Executor**.
+3. Tap **`+ Create New`** → **`Paste`**.
+4. Tap **`Save As`** and name it `Hyenavia Loader.lua`.
+5. Tap **`Run/Execute`** — the **Hyenavia Loader** window opens automatically. Choose a script and tap **Launch Script**.
+6. Next time, just select `Hyenavia Loader.lua` in Executor and tap **`Run/Execute`** (it auto-fetches the latest Loader; no need to copy-paste again).
+
+### Troubleshooting
+
+| Issue | Cause & Fix |
+|---|---|
+| ZArchiver shows **"Corrupt archive"** / **"Arsip rusak"** | `.lua` files are not `.zip`/`.rar` archives. Do not open or extract them in ZArchiver; use the Mini Bootstrap method above. |
+| `Android/data/com.iprogramincpp.gtrecomp` **"Access is denied"** | Android 11+ scoped storage restriction. No folder access is needed — paste the Mini Bootstrap directly in CGT Executor. |
+| `MakeRequest` / `RunThread` / `Sha256` unavailable | Update CreativeGrowtopia to **v1.55+** (Lua 5.4). |
+
+### Notes
+- All scripts run directly from the cloud (no local source cache).
+- Per-account settings (`cfg_*` / `wh_*`) remain stored locally per account.
+- The `assets/` folder is used for Discord Webhook embed images.
