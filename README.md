@@ -9,7 +9,8 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 
 ## Bahasa Indonesia
 
-> **Penting (Android):** File `.lua` **bukan** file arsip (`.zip`/`.rar`). Jangan buka atau ekstrak di ZArchiver agar tidak muncul **"Arsip rusak"**. Anda juga **tidak perlu** membuka folder `Android/data/com.iprogramincpp.gtrecomp` yang terkena **"Access is denied"** — cukup gunakan metode **Mini Bootstrap** di bawah.
+> [!IMPORTANT]
+> **Do Your Own Research (DYOR):** Pengaturan & cara pakai masing-masing script sepenuhnya dipelajari mandiri — silakan eksplor opsi di dalam UI script (**tidak menyediakan panduan setting satu per satu**).
 
 ### Cara Pasang di PC
 
@@ -27,6 +28,9 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 4. Pilih script yang diinginkan, lalu klik **Launch Script**.
 
 ### Cara Pasang di Android (Copy-Paste Mini Bootstrap)
+
+> [!WARNING]
+> File `.lua` **bukan** file arsip (`.zip`/`.rar`). Jangan buka atau ekstrak di ZArchiver agar tidak muncul **"Arsip rusak"**. Anda juga **tidak perlu** membuka folder `Android/data/com.iprogramincpp.gtrecomp` (**"Access is denied"**) — cukup gunakan metode **Mini Bootstrap** di bawah.
 
 1. Salin kode **Mini Bootstrap** di bawah ini:
    ```lua
@@ -69,7 +73,8 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 
 ## English
 
-> **Important (Android):** A `.lua` file is **not** an archive (`.zip`/`.rar`). Do not open or extract it in ZArchiver, or you will see **"Corrupt archive"** (*"Arsip rusak"*). You also **do not** need access to `Android/data/com.iprogramincpp.gtrecomp` (**"Access is denied"**) — use the **Mini Bootstrap** method below instead.
+> [!IMPORTANT]
+> **Do Your Own Research (DYOR):** Configuring and using each script is completely self-guided — please explore the options inside each script's UI on your own (**no 1-on-1 setup support provided**).
 
 ### PC Installation
 
@@ -87,6 +92,9 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 4. Pick the script you want and click **Launch Script**.
 
 ### Android Installation (Copy-Paste Mini Bootstrap)
+
+> [!WARNING]
+> A `.lua` file is **not** an archive (`.zip`/`.rar`). Do not open or extract it in ZArchiver, or you will see **"Corrupt archive"** (*"Arsip rusak"*). You also **do not** need access to `Android/data/com.iprogramincpp.gtrecomp` (**"Access is denied"**) — use the **Mini Bootstrap** method below instead.
 
 1. Copy the **Mini Bootstrap** snippet below:
    ```lua
