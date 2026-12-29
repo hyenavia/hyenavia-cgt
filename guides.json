@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-29",
+  "scripts": [
+    {
+      "slug": "pnb_cgt",
+      "name": "PNB CGT",
+      "tag": "v1.55 - Tested",
+      "status": "Tested",
+      "summary": "Personal Private BFG with per-account JSON config & async webhooks.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "surg_cgt",
+      "name": "Surg CGT",
+      "tag": "v1.55 - Tested",
+      "status": "Tested",
+      "summary": "Auto Surgery (Surg-E On-Demand & Player Loop) with Lock Pos, Auto-Reconnect, malpractice cure & webhooks.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "modage_cgt",
+      "name": "Modage CGT",
+      "tag": "v1.55 - Tested",
+      "status": "Tested",
+      "summary": "Auto /modage for surgery patients with UI, Lock Position, Auto-Reconnect & JSON profiles.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "transporter_cgt",
+      "name": "Transporter CGT",
+      "tag": "v1.55 - Untested",
+      "status": "Untested",
+      "summary": "World-to-World Transporter (Vending / Magplant / Dropped Item) with World:DoorID & auto-reconnect.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "crime_cgt",
+      "name": "Crime CGT",
+      "tag": "v1.55 - Tested",
+      "status": "Tested",
+      "summary": "Auto Crime villain battle with deck builder, progress tracker, JSON profiles & Live PATCH webhook.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "chemsynth_cgt",
+      "name": "Chemsynth CGT",
+      "tag": "v1.55 - Untested",
+      "status": "Untested",
+      "summary": "Auto Chemsynth tank & processor controller with Lock Pos, Auto-Reconnect & Live PATCH webhook.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "fish_cgt",
+      "name": "Fish CGT",
+      "tag": "v1.55 - Tested",
+      "status": "Tested",
+      "summary": "Auto Fish with bait search, configurable target tile, top 10 fastest stats & Live PATCH webhook.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "setmag_cgt",
+      "name": "SetMag CGT",
+      "tag": "v1.55 - Untested",
+      "status": "Untested",
+      "summary": "Auto set unassigned Magplants to any item ID/name with optional BG filter & JSON profiles.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "converter_cgt",
+      "name": "Converter CGT",
+      "tag": "v1.55 - Tested",
+      "status": "Tested",
+      "summary": "All-in-one converter: Gems->DL/BGL, PGems/Tax->UWS, Tax->GToken & Activity Shop purchase.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "ptht_cgt",
+      "name": "PTHT CGT",
+      "tag": "v1.55 - Tested",
+      "status": "Tested",
+      "summary": "2-Account Vertical MRAY PTHT (Acc 1 PT+UWS+2-Pass HT / Acc 2 Chase-Overlap PT Only) with manual Magplant remote, Take UWS & Dual Webhook (Cheater timestamp).",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "plat_cgt",
+      "name": "Plat CGT",
+      "tag": "v1.55 - Untested",
+      "status": "Untested",
+      "summary": "All-in-one Platform manager (Put / Clear / Replace) with MRAY 10-tile, Any-FG safe filter, multi-source supply & JSON profiles.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "sb_cgt",
+      "name": "SB CGT",
+      "tag": "v1.55 - Untested",
+      "status": "Untested",
+      "summary": "Auto Super Broadcast (remake of BooLua) with 3-min cooldown, Count/Duration modes, Copy Sign, Auto-Reconnect, Lock Pos & Dual Webhook (Owner Live PATCH + Buyer POST per SB).",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "autofind_cgt",
+      "name": "Auto Find CGT",
+      "tag": "v1.55 - Tested",
+      "status": "Tested",
+      "summary": "Auto Item Search with Keep, Drop (Lock Pos & Auto-Shift), Store Magplant & Store Vending/DigiVend modes + JSON profiles.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "proxy_cgt",
+      "name": "Proxy CGT",
+      "tag": "v1.55 - Tested",
+      "status": "Tested",
+      "summary": "All-in-One OnDialog Proxy: Smart Lock/Bank/Convert, Wrench & Pull, 8-Mode Spin Checker + Anti-Fake, BTK/BJ Hoster with Render Zone Visualizer, Filters, Copy/Scan Tools, Floating HUD & Dual Webhook.",
+      "howto": "",
+      "showcase_url": ""
+    },
+    {
+      "slug": "take_item_cgt",
+      "name": "Take Item CGT",
+      "tag": "v1.55 - Untested",
+      "status": "Untested",
+      "summary": "Auto Take Floating Gems & Whitelist Items (max stack 250) with Auto Trash/Recycle, A* FlyPath (no /ghost), 1-World Auto-Reconnect & JSON profiles.",
+      "howto": "",
+      "showcase_url": ""
+    }
+  ]
+}
