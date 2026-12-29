@@ -8,7 +8,8 @@
       "tag": "v1.55 - Tested",
       "status": "Tested",
       "summary": "Personal Private BFG with per-account JSON config & async webhooks.",
-      "howto": "",
+      "howto": "How to Use:\n- Set Mag BG ID, then click Scan Mag to check your Magplants.\n- Set PG Mag BG to count Pink Gemstones in Magplants for webhook (0 = Off).\n- Set PNB, TEL, and DONO tiles using Wrench or My Pos.\n- Configure consumables in Consume and auto-convert/Dono in Bank.\n- Click START to begin farming with Ghost Fly.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.\n- Reload = undo unsaved edits | Reset = restore defaults.",
+      "howto_id": "Cara Pakai:\n- Isi Mag BG ID, lalu klik Scan Mag untuk mengecek Magplant.\n- Isi PG Mag BG untuk menghitung Pink Gemstone di Magplant ke webhook (0 = Off).\n- Atur tile PNB, TEL, dan DONO memakai Wrench atau My Pos.\n- Atur consumable di tab Consume serta auto-convert/Dono di tab Bank.\n- Klik START untuk mulai farming dengan Ghost Fly.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.\n- Reload = batalkan perubahan | Reset = kembalikan ke default.",
       "showcase_url": ""
     },
     {
@@ -17,7 +18,8 @@
       "tag": "v1.55 - Tested",
       "status": "Tested",
       "summary": "Auto Surgery (Surg-E On-Demand & Player Loop) with Lock Pos, Auto-Reconnect, malpractice cure & webhooks.",
-      "howto": "",
+      "howto": "Modes:\n- Surg-E (On-Demand): Click START, wrench Surg-E or any patient.\n- Player Loop: Click START, wrench a player once to loop.\n\nTips:\n- Cure Mode fixes malpractice automatically (Legal Briefs / /modage).\n- Tools tab auto-buys Surgical Kits & trashes excess tools.\n- Save = this account | Set Default = template for new accounts.",
+      "howto_id": "Mode:\n- Surg-E (On-Demand): Klik START, lalu wrench Surg-E atau pasien.\n- Player Loop: Klik START, lalu wrench seorang player sekali untuk loop.\n\nTips:\n- Cure Mode menyembuhkan malpractice otomatis (Legal Briefs / /modage).\n- Tab Tools membeli Surgical Kit otomatis & membuang tool berlebih.\n- Save = simpan akun ini | Set Default = template akun baru.",
       "showcase_url": ""
     },
     {
@@ -26,7 +28,8 @@
       "tag": "v1.55 - Tested",
       "status": "Tested",
       "summary": "Auto /modage for surgery patients with UI, Lock Position, Auto-Reconnect & JSON profiles.",
-      "howto": "",
+      "howto": "How to Use:\n- Set Modage Minutes and choose which triggers run /modage.\n- Click START to listen automatically, or click Run Now anytime.\n- Optional (Advanced): lock your tile with My Pos & enable Auto-Reconnect.\n- Leave Lock World blank to stay in your current world.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.\n- Reload = undo unsaved edits | Reset = restore defaults.",
+      "howto_id": "Cara Pakai:\n- Atur Modage Minutes dan pilih trigger untuk menjalankan /modage.\n- Klik START untuk mendengarkan otomatis, atau Run Now kapan saja.\n- Opsional (Advanced): kunci posisi dengan My Pos & aktifkan Auto-Reconnect.\n- Kosongkan Lock World agar tetap di world saat ini.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.\n- Reload = batalkan perubahan | Reset = kembalikan ke default.",
       "showcase_url": ""
     },
     {
@@ -35,7 +38,8 @@
       "tag": "v1.55 - Untested",
       "status": "Untested",
       "summary": "World-to-World Transporter (Vending / Magplant / Dropped Item) with World:DoorID & auto-reconnect.",
-      "howto": "",
+      "howto": "How to Use:\n- Set Item ID, Take World, and Save World (WORLD or WORLD:DOOR).\n- Pick where to Take From (Vend / Mag / Drop) and Save To (Vend / Mag).\n- Marker FG = block ID directly above Vending Machines (0 = all).\n- Mag BG = background block behind Magplants (0 = all).\n- Click START to move batches automatically.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.",
+      "howto_id": "Cara Pakai:\n- Isi Item ID, Take World, dan Save World (format WORLD atau WORLD:DOOR).\n- Pilih sumber Take From (Vend / Mag / Drop) dan tujuan Save To (Vend / Mag).\n- Marker FG = ID block tepat di atas Vending Machine (0 = semua).\n- Mag BG = ID background di belakang Magplant (0 = semua).\n- Klik START untuk memindahkan item otomatis.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.",
       "showcase_url": ""
     },
     {
@@ -44,7 +48,8 @@
       "tag": "v1.55 - Tested",
       "status": "Tested",
       "summary": "Auto Crime villain battle with deck builder, progress tracker, JSON profiles & Live PATCH webhook.",
-      "howto": "",
+      "howto": "How to Use:\n- Enter a Crime world with villains.\n- Click Scan to check villains, or click START to fight automatically.\n- Enable Auto-Move to walk to each villain before fighting.\n- Leave Lock World blank to reconnect to your current world.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.\n- Reload = undo unsaved edits | Reset = restore defaults.",
+      "howto_id": "Cara Pakai:\n- Masuk ke world Crime yang berisi villain.\n- Klik Scan untuk mengecek villain, atau klik START untuk bertarung otomatis.\n- Aktifkan Auto-Move agar karakter berjalan ke tiap villain sebelum fight.\n- Kosongkan Lock World agar reconnect ke world saat ini.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.\n- Reload = batalkan perubahan | Reset = kembalikan ke default.",
       "showcase_url": ""
     },
     {
@@ -53,7 +58,8 @@
       "tag": "v1.55 - Untested",
       "status": "Untested",
       "summary": "Auto Chemsynth tank & processor controller with Lock Pos, Auto-Reconnect & Live PATCH webhook.",
-      "howto": "",
+      "howto": "How to Use:\n- Stand above your Chemsynth row (target y = your y + Row Offset Y).\n- Click Inspect Row to verify Tank & Processor tiles are detected.\n- Click START to cycle and place chemicals automatically.\n- Use Lock Pos (My Pos) & Auto-Reconnect for AFK sessions.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.",
+      "howto_id": "Cara Pakai:\n- Berdiri di atas baris Chemsynth (target y = y kamu + Row Offset Y).\n- Klik Inspect Row untuk memastikan tile Tank & Processor terdeteksi.\n- Klik START untuk memproses dan menaruh chemical otomatis.\n- Gunakan Lock Pos (My Pos) & Auto-Reconnect untuk sesi AFK.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.",
       "showcase_url": ""
     },
     {
@@ -62,7 +68,8 @@
       "tag": "v1.55 - Tested",
       "status": "Tested",
       "summary": "Auto Fish with bait search, configurable target tile, top 10 fastest stats & Live PATCH webhook.",
-      "howto": "",
+      "howto": "How to Use:\n- Stand near water and enter your Bait ID.\n- Choose Water Tile direction, or pick Custom and wrench the tile.\n- Enable Auto Buy Bait to restock automatically via Item Search.\n- Use Recycle tab to auto-recycle caught fish (Keep List stays safe).\n- Leave Lock World blank to reconnect to your current world.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.",
+      "howto_id": "Cara Pakai:\n- Berdiri dekat air dan masukkan Bait ID.\n- Pilih arah Water Tile, atau pilih Custom lalu wrench tile air.\n- Aktifkan Auto Buy Bait untuk restock otomatis lewat Item Search.\n- Pakai tab Recycle untuk recycle ikan otomatis (Keep List tetap aman).\n- Kosongkan Lock World agar reconnect ke world saat ini.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.",
       "showcase_url": ""
     },
     {
@@ -71,7 +78,8 @@
       "tag": "v1.55 - Untested",
       "status": "Untested",
       "summary": "Auto set unassigned Magplants to any item ID/name with optional BG filter & JSON profiles.",
-      "howto": "",
+      "howto": "How to Use:\n- Enter an Item ID or type the Item Name and click Lookup Name.\n- Optional: set Mag BG ID to target only specific Magplants (0 = all).\n- Enable Only Empty to skip Magplants that already have an item.\n- Click START to assign all matching Magplants in this world.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.\n- Reload = undo unsaved edits | Reset = restore defaults.",
+      "howto_id": "Cara Pakai:\n- Masukkan Item ID atau ketik Item Name lalu klik Lookup Name.\n- Opsional: isi Mag BG ID untuk menarget Magplant tertentu (0 = semua).\n- Aktifkan Only Empty agar Magplant yang sudah terisi dilewati.\n- Klik START untuk mengatur semua Magplant yang cocok di world ini.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.\n- Reload = batalkan perubahan | Reset = kembalikan ke default.",
       "showcase_url": ""
     },
     {
@@ -80,7 +88,8 @@
       "tag": "v1.55 - Tested",
       "status": "Tested",
       "summary": "All-in-one converter: Gems->DL/BGL, PGems/Tax->UWS, Tax->GToken & Activity Shop purchase.",
-      "howto": "",
+      "howto": "Modes:\n- Gems -> DL/BGL: Stand near a Telephone, click START.\n- PGems / Tax -> UWS: Click START, wrench Princess once.\n- Magplant PGems -> UWS: Set BG (0=PG), START, wrench Princess.\n- Tax -> GToken: Join world with Telephone, click START.\n- Activity Shop: Pick item & stack-full action, click START.\n\nTips:\n- Activity Item ID auto-detects; override only if needed.\n- Vend starts at My Pos & moves Right (+X) or Left (-X).\n- Save = this account | Set Default = new accounts.",
+      "howto_id": "Mode:\n- Gems -> DL/BGL: Berdiri dekat Telephone, klik START.\n- PGems / Tax -> UWS: Klik START, lalu wrench Princess sekali.\n- Magplant PGems -> UWS: Atur BG (0=PG), klik START, wrench Princess.\n- Tax -> GToken: Masuk world ber-Telephone, klik START.\n- Activity Shop: Pilih item & aksi saat stack penuh, klik START.\n\nTips:\n- Activity Item ID terdeteksi otomatis; ubah jika perlu saja.\n- Vend mulai dari My Pos & geser Kanan (+X) atau Kiri (-X).\n- Save = simpan akun ini | Set Default = akun baru.",
       "showcase_url": ""
     },
     {
@@ -89,7 +98,8 @@
       "tag": "v1.55 - Tested",
       "status": "Tested",
       "summary": "2-Account Vertical MRAY PTHT (Acc 1 PT+UWS+2-Pass HT / Acc 2 Chase-Overlap PT Only) with manual Magplant remote, Take UWS & Dual Webhook (Cheater timestamp).",
-      "howto": "",
+      "howto": "How to Use:\n- Pick Role: Acc 1 (Main) or Acc 2 (Helper).\n- Click Detect & Scan Mag to verify layout & Magplants.\n- Manual Remote only. Keep at least 600k Gems for UWS & Role Cheat.\n- Configure UWS, Consumables, and Webhooks on Acc 1 only.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.\n- Reload = undo unsaved edits | Reset = restore defaults.",
+      "howto_id": "Cara Pakai:\n- Pilih Role: Acc 1 (Main) atau Acc 2 (Helper).\n- Klik Detect & Scan Mag untuk memverifikasi layout & Magplant.\n- Wajib Remote manual. Sediakan minimal 600k Gems untuk UWS & Role Cheat.\n- Atur UWS, Consumables, dan Webhook hanya di Acc 1.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.\n- Reload = batalkan perubahan | Reset = kembalikan ke default.",
       "showcase_url": ""
     },
     {
@@ -98,7 +108,8 @@
       "tag": "v1.55 - Untested",
       "status": "Untested",
       "summary": "All-in-one Platform manager (Put / Clear / Replace) with MRAY 10-tile, Any-FG safe filter, multi-source supply & JSON profiles.",
-      "howto": "",
+      "howto": "How to Use:\n- Click Detect World first to auto-fill world size & current plat.\n- Put: Places New Plat on empty rows.\n- Clear: Breaks Old Plat or Any FG (locks & doors stay protected).\n- Replace: Clears Old Plat and places New Plat.\n- Supply controls where New Plat comes from (Search / Inv / Mag / Drop).\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.",
+      "howto_id": "Cara Pakai:\n- Klik Detect World dulu agar ukuran world & plat saat ini terisi otomatis.\n- Put: Memasang New Plat di baris kosong.\n- Clear: Menghancurkan Old Plat atau Any FG (lock & door tetap aman).\n- Replace: Membersihkan Old Plat lalu memasang New Plat.\n- Supply mengatur sumber New Plat (Search / Inv / Mag / Drop).\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.",
       "showcase_url": ""
     },
     {
@@ -107,7 +118,8 @@
       "tag": "v1.55 - Untested",
       "status": "Untested",
       "summary": "Auto Super Broadcast (remake of BooLua) with 3-min cooldown, Count/Duration modes, Copy Sign, Auto-Reconnect, Lock Pos & Dual Webhook (Owner Live PATCH + Buyer POST per SB).",
-      "howto": "",
+      "howto": "How to Use:\n- Write your SB Message or click Wrench Sign / Scan Sign to copy one.\n- In Settings, pick Count (Total SB) or Duration (Hours & Mins).\n- Click START to send SBs automatically on cooldown (default 180s).\n- Webhook supports Owner Status (Live PATCH) & Buyer Event (POST).\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.",
+      "howto_id": "Cara Pakai:\n- Tulis SB Message atau klik Wrench Sign / Scan Sign untuk menyalin sign.\n- Di Settings, pilih Count (total SB) atau Duration (jam & menit).\n- Klik START untuk mengirim SB otomatis sesuai cooldown (default 180s).\n- Webhook mendukung Owner Status (Live PATCH) & Buyer Event (POST).\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.",
       "showcase_url": ""
     },
     {
@@ -116,7 +128,8 @@
       "tag": "v1.55 - Tested",
       "status": "Tested",
       "summary": "Auto Item Search with Keep, Drop (Lock Pos & Auto-Shift), Store Magplant & Store Vending/DigiVend modes + JSON profiles.",
-      "howto": "",
+      "howto": "Modes:\n- Keep: Searches until backpack reaches Target Count (0 = 200).\n- Drop: Drops batches on your Drop tile (auto-shifts +X if full).\n- Magplant: Stores batches into Magplants matching BG ID (0 = all).\n- Vending: Stocks Vending/DigiVend machines (auto-sets if empty).\n\nTips:\n- Enter Item ID or type Item Name and click Lookup.\n- Save = this account | Set Default = template for new accounts.",
+      "howto_id": "Mode:\n- Keep: Search sampai backpack mencapai Target Count (0 = 200).\n- Drop: Menjatuhkan item di tile Drop (geser +X otomatis jika penuh).\n- Magplant: Menyimpan item ke Magplant sesuai BG ID (0 = semua).\n- Vending: Mengisi Vending/DigiVend (auto-set jika kosong).\n\nTips:\n- Masukkan Item ID atau ketik Item Name lalu klik Lookup.\n- Save = simpan akun ini | Set Default = template akun baru.",
       "showcase_url": ""
     },
     {
@@ -125,7 +138,8 @@
       "tag": "v1.55 - Tested",
       "status": "Tested",
       "summary": "All-in-One OnDialog Proxy: Smart Lock/Bank/Convert, Wrench & Pull, 8-Mode Spin Checker + Anti-Fake, BTK/BJ Hoster with Render Zone Visualizer, Filters, Copy/Scan Tools, Floating HUD & Dual Webhook.",
-      "howto": "",
+      "howto": "Quick Commands:\n- /proxy (or Social Portal): Open main Proxy menu.\n- /btk: Open Hoster BTK/BJ menu | /logs: View recent logs.\n- /wl /dl /bgl /blk <amt>: Fast drop locks | /bal: Check balance.\n- /wp /wk /wb /wt /woff: Set wrench mode | /warp <world>: Warp.\n- Hotkeys: F1 Pull | F2 Off | F3 Re-Pull | F4 Ghost | F5 AutoWin | F6 HUD.",
+      "howto_id": "Perintah Cepat:\n- /proxy (atau Social Portal): Buka menu utama Proxy.\n- /btk: Buka menu Hoster BTK/BJ | /logs: Lihat log terbaru.\n- /wl /dl /bgl /blk <jumlah>: Drop lock cepat | /bal: Cek saldo.\n- /wp /wk /wb /wt /woff: Atur mode wrench | /warp <world>: Pindah world.\n- Hotkey: F1 Pull | F2 Off | F3 Re-Pull | F4 Ghost | F5 AutoWin | F6 HUD.",
       "showcase_url": ""
     },
     {
@@ -134,7 +148,8 @@
       "tag": "v1.55 - Untested",
       "status": "Untested",
       "summary": "Auto Take Floating Gems & Whitelist Items (max stack 250) with Auto Trash/Recycle, A* FlyPath (no /ghost), 1-World Auto-Reconnect & JSON profiles.",
-      "howto": "",
+      "howto": "Modes:\n- Gems Only: Collects dropped Gems (112) in the target world.\n- Whitelist: Collects only items listed as ID or name.\n\nTips:\n- World supports WORLD or WORLD:DOOR format.\n- Standby Loop waits quietly when the world is empty.\n- Auto Trash never deletes Gems, WL, DL, BGL, or Black Gem Lock.\n- Save = this account | Set Default = template for new accounts.",
+      "howto_id": "Mode:\n- Gems Only: Mengambil Gems (112) yang jatuh di world tujuan.\n- Whitelist: Hanya mengambil item sesuai daftar ID atau nama.\n\nTips:\n- World mendukung format WORLD atau WORLD:DOOR.\n- Standby Loop menunggu tenang saat world kosong.\n- Auto Trash tidak pernah menghapus Gems, WL, DL, BGL, atau Black Gem Lock.\n- Save = simpan akun ini | Set Default = template akun baru.",
       "showcase_url": ""
     }
   ]
