@@ -3,7 +3,7 @@
 Koleksi script gratis CreativeGrowtopia (**Lua 5.4, v1.55+**) oleh **Hyenavia**.
 Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 
-[Bahasa Indonesia](#bahasa-indonesia) · [English](#english)
+[Bahasa Indonesia](#bahasa-indonesia) · [English](#english) · [Discord (Mamochi)](https://discord.gg/TWfVjJU6vd)
 
 ---
 
