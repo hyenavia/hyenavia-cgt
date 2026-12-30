@@ -16,13 +16,13 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 
 **Opsi 1 — Lewat Mallow (Direkomendasikan)**
 1. [Download Mallow](https://github.com/hyenavia/hyenavia-cgt/releases/latest/download/Mallow.exe) dan jalankan aplikasinya.
-2. Pasang atau update `- Hyenavia Loader CGT.lua` ke folder `scripts/` langsung dengan 1 klik dari Mallow.
+2. Pasang `- Hyenavia Loader CGT.lua` ke folder `scripts/` **cukup 1 kali** dengan 1 klik dari Mallow (otomatis selalu memuat Loader terbaru setiap dijalankan).
 3. Buka CreativeGrowtopia **v1.55+** → **Dev Menu > Executor**.
 4. Pilih `- Hyenavia Loader CGT.lua` lalu klik **Run/Execute**.
 5. Pilih script yang diinginkan, lalu klik **Launch Script**.
 
 **Opsi 2 — Manual**
-1. Download `- Hyenavia Loader CGT.lua` dari repository ini.
+1. Download `- Hyenavia Loader CGT.lua` **sekali saja** dari repository ini (otomatis memuat Loader terbaru setiap dijalankan; bisa juga copas kode Bootstrap di bawah langsung ke Executor seperti Android).
 2. Masukkan ke folder `scripts/` milik CreativeGrowtopia (sebelah `CreativeGrowtopia.exe`).
 3. Buka **Dev Menu > Executor**, pilih `- Hyenavia Loader CGT.lua`, lalu klik **Run/Execute**.
 4. Pilih script yang diinginkan, lalu klik **Launch Script**.
@@ -34,16 +34,20 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 
 1. Salin kode **Mini Bootstrap** di bawah ini:
    ```lua
-   -- Hyenavia Loader Bootstrap (Android / Copy-Paste)
+   -- Hyenavia Loader Bootstrap (PC & Android - Auto-Update)
    if __hyenavia_boot then return end
    __hyenavia_boot = true
    if type(MakeRequest) ~= "function" or type(RunThread) ~= "function" then
      LogToConsole("`4[Hyenavia] Requires CGT v1.55+ (MakeRequest & RunThread).")
      return
    end
-   LogToConsole("`9[Hyenavia] Downloading latest Loader...")
-   local r = MakeRequest("https://raw.githubusercontent.com/hyenavia/hyenavia-cgt/main/-%20Hyenavia%20Loader%20CGT.lua", "GET", {}, "", 15000)
+   LogToConsole("`9[Hyenavia] Loading latest Loader...")
+   local r = MakeRequest("https://raw.githubusercontent.com/hyenavia/hyenavia-cgt/main/core/loader.lua", "GET", {}, "", 15000)
    if r and not r.error and r.status == 200 and type(r.content) == "string" and #r.content > 0 then
+     if #r.content > 1048576 then
+       LogToConsole("`4[Hyenavia] Loader exceeds 1 MiB limit.")
+       return
+     end
      local ok, err = RunThread(r.content, "Hyenavia Loader")
      if not ok then LogToConsole("`4[Hyenavia] Launch failed: " .. tostring(err)) end
    else
@@ -65,6 +69,7 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 | Muncul error `MakeRequest` / `RunThread` / `Sha256` unavailable | Update CreativeGrowtopia ke versi **v1.55+** (Lua 5.4). |
 
 ### Catatan
+- `- Hyenavia Loader CGT.lua` adalah Thin Bootstrap auto-update (menarik Loader terbaru dari `core/loader.lua`), sehingga PC maupun Android cukup pasang sekali.
 - Seluruh script berjalan langsung dari cloud (tanpa cache source lokal).
 - Pengaturan akun (`cfg_*` / `wh_*`) tetap tersimpan aman secara lokal per akun.
 - Folder `assets/` digunakan untuk gambar embed Discord Webhook.
@@ -80,13 +85,13 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 
 **Option 1 — Via Mallow (Recommended)**
 1. [Download Mallow](https://github.com/hyenavia/hyenavia-cgt/releases/latest/download/Mallow.exe) and open it.
-2. Install or update `- Hyenavia Loader CGT.lua` into your `scripts/` folder in 1 click directly from Mallow.
+2. Install `- Hyenavia Loader CGT.lua` into your `scripts/` folder **once** in 1 click directly from Mallow (auto-updates to the latest Loader on every run).
 3. Open CreativeGrowtopia **v1.55+** → **Dev Menu > Executor**.
 4. Select `- Hyenavia Loader CGT.lua` and click **Run/Execute**.
 5. Pick the script you want and click **Launch Script**.
 
 **Option 2 — Manual**
-1. Download `- Hyenavia Loader CGT.lua` from this repository.
+1. Download `- Hyenavia Loader CGT.lua` **once** from this repository (auto-updates to the latest Loader on every run; you can also copy-paste the Bootstrap snippet below directly into Executor like Android).
 2. Place it inside CreativeGrowtopia's `scripts/` folder (next to `CreativeGrowtopia.exe`).
 3. Open **Dev Menu > Executor**, select `- Hyenavia Loader CGT.lua`, and click **Run/Execute**.
 4. Pick the script you want and click **Launch Script**.
@@ -98,16 +103,20 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 
 1. Copy the **Mini Bootstrap** snippet below:
    ```lua
-   -- Hyenavia Loader Bootstrap (Android / Copy-Paste)
+   -- Hyenavia Loader Bootstrap (PC & Android - Auto-Update)
    if __hyenavia_boot then return end
    __hyenavia_boot = true
    if type(MakeRequest) ~= "function" or type(RunThread) ~= "function" then
      LogToConsole("`4[Hyenavia] Requires CGT v1.55+ (MakeRequest & RunThread).")
      return
    end
-   LogToConsole("`9[Hyenavia] Downloading latest Loader...")
-   local r = MakeRequest("https://raw.githubusercontent.com/hyenavia/hyenavia-cgt/main/-%20Hyenavia%20Loader%20CGT.lua", "GET", {}, "", 15000)
+   LogToConsole("`9[Hyenavia] Loading latest Loader...")
+   local r = MakeRequest("https://raw.githubusercontent.com/hyenavia/hyenavia-cgt/main/core/loader.lua", "GET", {}, "", 15000)
    if r and not r.error and r.status == 200 and type(r.content) == "string" and #r.content > 0 then
+     if #r.content > 1048576 then
+       LogToConsole("`4[Hyenavia] Loader exceeds 1 MiB limit.")
+       return
+     end
      local ok, err = RunThread(r.content, "Hyenavia Loader")
      if not ok then LogToConsole("`4[Hyenavia] Launch failed: " .. tostring(err)) end
    else
@@ -129,6 +138,7 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 | `MakeRequest` / `RunThread` / `Sha256` unavailable | Update CreativeGrowtopia to **v1.55+** (Lua 5.4). |
 
 ### Notes
+- `- Hyenavia Loader CGT.lua` is an auto-updating Thin Bootstrap (it fetches the latest Loader from `core/loader.lua`), so both PC and Android users only need to install it once.
 - All scripts run directly from the cloud (no local source cache).
 - Per-account settings (`cfg_*` / `wh_*`) remain stored locally per account.
 - The `assets/` folder is used for Discord Webhook embed images.
