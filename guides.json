@@ -98,8 +98,8 @@
       "tag": "v1.55 - Tested",
       "status": "Tested",
       "summary": "2-Account Vertical MRAY PTHT (Acc 1 PT+UWS+2-Pass HT / Acc 2 Chase-Overlap PT Only) with auto-take Magplant remote, Take UWS & Dual Webhook (Cheater timestamp).",
-      "howto": "How to Use:\n- Pick Role: Acc 1 (Main) or Acc 2 (Helper).\n- Set Seed ID & Mag BG ID (0 = all Magplants), then click Detect & Scan Mag.\n- Script auto-takes & rotates Magplant remotes (Cheat Auto-Remote stays OFF).\n- Keep at least 600k Gems for UWS & Role Cheat.\n- Configure UWS, Consumables, and Webhooks on Acc 1 only.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.\n- Reload = undo unsaved edits | Reset = restore defaults.",
-      "howto_id": "Cara Pakai:\n- Pilih Role: Acc 1 (Main) atau Acc 2 (Helper).\n- Isi Seed ID & Mag BG ID (0 = semua Magplant), lalu klik Detect & Scan Mag.\n- Script otomatis ambil & rotasi remote Magplant (Cheat Auto-Remote tetap OFF).\n- Sediakan minimal 600k Gems untuk UWS & Role Cheat.\n- Atur UWS, Consumables, dan Webhook hanya di Acc 1.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.\n- Reload = batalkan perubahan | Reset = kembalikan ke default.",
+      "howto": "How to Use:\n- Pick Role: Acc 1 (Main) or Acc 2 (Helper).\n- Enable /ghost before START (Stepped TP mode).\n- Set Seed ID & Mag BG ID (0 = all Magplants), then click Detect & Scan Mag.\n- Script auto-takes & rotates Magplant remotes (Cheat Auto-Remote stays OFF).\n- Keep at least 600k Gems for UWS & Role Cheat.\n- Configure UWS, Consumables, and Webhooks on Acc 1 only.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.\n- Reload = undo unsaved edits | Reset = restore defaults.",
+      "howto_id": "Cara Pakai:\n- Pilih Role: Acc 1 (Main) atau Acc 2 (Helper).\n- Aktifkan /ghost sebelum START (mode Stepped TP).\n- Isi Seed ID & Mag BG ID (0 = semua Magplant), lalu klik Detect & Scan Mag.\n- Script otomatis ambil & rotasi remote Magplant (Cheat Auto-Remote tetap OFF).\n- Sediakan minimal 600k Gems untuk UWS & Role Cheat.\n- Atur UWS, Consumables, dan Webhook hanya di Acc 1.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.\n- Reload = batalkan perubahan | Reset = kembalikan ke default.",
       "showcase_url": ""
     },
     {
@@ -147,7 +147,7 @@
       "name": "Take Item CGT",
       "tag": "v1.55 - Untested",
       "status": "Untested",
-      "summary": "Auto Take Floating Gems & Whitelist Items (max stack 250) with Auto Trash/Recycle, A* FlyPath (no /ghost), 1-World Auto-Reconnect & JSON profiles.",
+      "summary": "Auto Take Floating Gems & Whitelist Items (max stack 250) with Auto Trash/Recycle, A* Stepped (no /ghost), 1-World Auto-Reconnect & JSON profiles.",
       "howto": "Modes:\n- Gems Only: Collects dropped Gems (112) in the target world.\n- Whitelist: Collects only items listed as ID or name.\n\nTips:\n- World supports WORLD or WORLD:DOOR format.\n- Standby Loop waits quietly when the world is empty.\n- Auto Trash never deletes Gems, WL, DL, BGL, or Black Gem Lock.\n- Save = this account | Set Default = template for new accounts.",
       "howto_id": "Mode:\n- Gems Only: Mengambil Gems (112) yang jatuh di world tujuan.\n- Whitelist: Hanya mengambil item sesuai daftar ID atau nama.\n\nTips:\n- World mendukung format WORLD atau WORLD:DOOR.\n- Standby Loop menunggu tenang saat world kosong.\n- Auto Trash tidak pernah menghapus Gems, WL, DL, BGL, atau Black Gem Lock.\n- Save = simpan akun ini | Set Default = template akun baru.",
       "showcase_url": ""
