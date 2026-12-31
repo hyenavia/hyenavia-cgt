@@ -117,7 +117,7 @@
       "name": "SB CGT",
       "tag": "v1.55 - Untested",
       "status": "Untested",
-      "summary": "Auto Super Broadcast (remake of BooLua) with 3-min cooldown, Count/Duration modes, Copy Sign, Auto-Reconnect, Lock Pos & Dual Webhook (Owner Live PATCH + Buyer POST per SB).",
+      "summary": "Auto Super Broadcast with 3-min cooldown, Count/Duration modes, Copy Sign, Auto-Reconnect, Lock Pos & Dual Webhook (Owner Live PATCH + Buyer POST per SB).",
       "howto": "How to Use:\n- Write your SB Message or click Wrench Sign / Scan Sign to copy one.\n- In Settings, pick Count (Total SB) or Duration (Hours & Mins).\n- Click START to send SBs automatically on cooldown (default 180s).\n- Webhook supports Owner Status (Live PATCH) & Buyer Event (POST).\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.",
       "howto_id": "Cara Pakai:\n- Tulis SB Message atau klik Wrench Sign / Scan Sign untuk menyalin sign.\n- Di Settings, pilih Count (total SB) atau Duration (jam & menit).\n- Klik START untuk mengirim SB otomatis sesuai cooldown (default 180s).\n- Webhook mendukung Owner Status (Live PATCH) & Buyer Event (POST).\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.",
       "showcase_url": ""
