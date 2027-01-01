@@ -67,6 +67,7 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 | ZArchiver menampilkan **"Arsip rusak"** | File `.lua` bukan `.zip`/`.rar`. Jangan dibuka atau diekstrak di ZArchiver; gunakan metode Mini Bootstrap di atas. |
 | `Android/data/com.iprogramincpp.gtrecomp` **"Access is denied"** | Batasan keamanan penyimpanan Android 11+. Tidak perlu akses folder tersebut — cukup tempel Mini Bootstrap langsung di Executor CGT. |
 | Muncul error `MakeRequest` / `RunThread` / `Sha256` unavailable | Update CreativeGrowtopia ke versi **v1.55+** (Lua 5.4). |
+| CGT / VM crash saat Webhook aktif (Android RAM kecil / VM) | Status Webhook (Live PATCH) membuat worker thread HTTPS secara berkala. Kosongkan **Status Webhook URL** dan gunakan **Event Webhook** saja (atau naikkan interval ke 600–900s jika tanpa VM), serta turunkan resolusi/FPS VM. |
 
 ### Catatan
 - `- Hyenavia Loader CGT.lua` adalah Thin Bootstrap auto-update (menarik Loader terbaru dari `core/loader.lua`), sehingga PC maupun Android cukup pasang sekali.
@@ -136,6 +137,7 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 | ZArchiver shows **"Corrupt archive"** / **"Arsip rusak"** | `.lua` files are not `.zip`/`.rar` archives. Do not open or extract them in ZArchiver; use the Mini Bootstrap method above. |
 | `Android/data/com.iprogramincpp.gtrecomp` **"Access is denied"** | Android 11+ scoped storage restriction. No folder access is needed — paste the Mini Bootstrap directly in CGT Executor. |
 | `MakeRequest` / `RunThread` / `Sha256` unavailable | Update CreativeGrowtopia to **v1.55+** (Lua 5.4). |
+| CGT / VM crashes when Webhook is enabled (low-end Android / VM) | Status Webhook (Live PATCH) spawns periodic HTTPS worker threads. Leave **Status Webhook URL** empty and use **Event Webhook** only (or raise interval to 600–900s on non-VM), and lower VM resolution/FPS. |
 
 ### Notes
 - `- Hyenavia Loader CGT.lua` is an auto-updating Thin Bootstrap (it fetches the latest Loader from `core/loader.lua`), so both PC and Android users only need to install it once.
