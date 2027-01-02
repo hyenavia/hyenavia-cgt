@@ -67,10 +67,13 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 | ZArchiver menampilkan **"Arsip rusak"** | File `.lua` bukan `.zip`/`.rar`. Jangan dibuka atau diekstrak di ZArchiver; gunakan metode Mini Bootstrap di atas. |
 | `Android/data/com.iprogramincpp.gtrecomp` **"Access is denied"** | Batasan keamanan penyimpanan Android 11+. Tidak perlu akses folder tersebut — cukup tempel Mini Bootstrap langsung di Executor CGT. |
 | Muncul error `MakeRequest` / `RunThread` / `Sha256` unavailable | Update CreativeGrowtopia ke versi **v1.55+** (Lua 5.4). |
+| `Discord Key Required` / `Invalid Key` / `Join Mamochi Server` / `UID Limit (3/3)` / `Enter a World First` | Klik **`Get Key`** di panel `#mochi-script` Discord **Mamochi**, lalu tempel sekali di Loader (**Link Discord Key** — otomatis terkunci setelah terhubung). Maks **3 UID** per akun Discord (hubungi staff jika perlu kelola slot), wajib tetap berada di server **Mamochi**, dan masuk ke world dulu sebelum launch script. |
+| Android Bootstrap error `unexpected symbol near '`'` (tanda ```` ```lua ````) | Hapus **baris pertama** (\`\`\`lua) dan **baris terakhir** (\`\`\`) jika ikut tersalin dari Discord. Kode harus dimulai dari `-- Hyenavia Loader Bootstrap` dan berakhir di `end`. |
 | CGT / VM crash saat Webhook aktif (Android RAM kecil / VM) | Status Webhook (Live PATCH) membuat worker thread HTTPS secara berkala. Kosongkan **Status Webhook URL** dan gunakan **Event Webhook** saja (atau naikkan interval ke 600–900s jika tanpa VM), serta turunkan resolusi/FPS VM. |
 
 ### Catatan
 - `- Hyenavia Loader CGT.lua` adalah Thin Bootstrap auto-update (menarik Loader terbaru dari `core/loader.lua`), sehingga PC maupun Android cukup pasang sekali.
+- Loader membutuhkan **Discord Key** gratis dari tombol **`Get Key`** di `#mochi-script` (tersimpan lokal di `loader_meta`, maks **3 UID** per akun Discord).
 - Seluruh script berjalan langsung dari cloud (tanpa cache source lokal).
 - Pengaturan akun (`cfg_*` / `wh_*`) tetap tersimpan aman secara lokal per akun.
 - Folder `assets/` digunakan untuk gambar embed Discord Webhook.
@@ -137,10 +140,13 @@ Free CreativeGrowtopia (**Lua 5.4, v1.55+**) script collection by **Hyenavia**.
 | ZArchiver shows **"Corrupt archive"** / **"Arsip rusak"** | `.lua` files are not `.zip`/`.rar` archives. Do not open or extract them in ZArchiver; use the Mini Bootstrap method above. |
 | `Android/data/com.iprogramincpp.gtrecomp` **"Access is denied"** | Android 11+ scoped storage restriction. No folder access is needed — paste the Mini Bootstrap directly in CGT Executor. |
 | `MakeRequest` / `RunThread` / `Sha256` unavailable | Update CreativeGrowtopia to **v1.55+** (Lua 5.4). |
+| `Discord Key Required` / `Invalid Key` / `Join Mamochi Server` / `UID Limit (3/3)` / `Enter a World First` | Click **`Get Key`** on the `#mochi-script` panel in the **Mamochi** Discord server and paste it once in the Loader (**Link Discord Key** — locks automatically once linked). Max **3 UIDs** per Discord account (ask staff to manage slots), stay in the **Mamochi** server, and enter a world before launching a script. |
+| Android Bootstrap error `unexpected symbol near '`'` (```` ```lua ```` marker) | Delete the **first line** (\`\`\`lua) and **last line** (\`\`\`) if copied from Discord. The script must start with `-- Hyenavia Loader Bootstrap` and end with `end`. |
 | CGT / VM crashes when Webhook is enabled (low-end Android / VM) | Status Webhook (Live PATCH) spawns periodic HTTPS worker threads. Leave **Status Webhook URL** empty and use **Event Webhook** only (or raise interval to 600–900s on non-VM), and lower VM resolution/FPS. |
 
 ### Notes
 - `- Hyenavia Loader CGT.lua` is an auto-updating Thin Bootstrap (it fetches the latest Loader from `core/loader.lua`), so both PC and Android users only need to install it once.
+- The Loader requires a free **Discord Key** from the **`Get Key`** button in `#mochi-script` (saved locally in `loader_meta`, max **3 UIDs** per Discord account).
 - All scripts run directly from the cloud (no local source cache).
 - Per-account settings (`cfg_*` / `wh_*`) remain stored locally per account.
 - The `assets/` folder is used for Discord Webhook embed images.

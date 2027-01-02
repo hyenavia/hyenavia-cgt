@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2027-01-02",
   "scripts": [
     {
       "slug": "pnb_cgt",
@@ -50,16 +50,6 @@
       "summary": "Auto Crime villain battle with deck builder, progress tracker, JSON profiles & Live PATCH webhook.",
       "howto": "How to Use:\n- Enter a Crime world with villains.\n- Click Scan to check villains, or click START to fight automatically.\n- Enable Auto-Move to walk to each villain before fighting.\n- Leave Lock World blank to reconnect to your current world.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.\n- Reload = undo unsaved edits | Reset = restore defaults.",
       "howto_id": "Cara Pakai:\n- Masuk ke world Crime yang berisi villain.\n- Klik Scan untuk mengecek villain, atau klik START untuk bertarung otomatis.\n- Aktifkan Auto-Move agar karakter berjalan ke tiap villain sebelum fight.\n- Kosongkan Lock World agar reconnect ke world saat ini.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.\n- Reload = batalkan perubahan | Reset = kembalikan ke default.",
-      "showcase_url": ""
-    },
-    {
-      "slug": "chemsynth_cgt",
-      "name": "Chemsynth CGT",
-      "tag": "v1.55 - Untested",
-      "status": "Untested",
-      "summary": "Auto Chemsynth tank & processor controller with Lock Pos, Auto-Reconnect & Live PATCH webhook.",
-      "howto": "How to Use:\n- Stand above your Chemsynth row (target y = your y + Row Offset Y).\n- Click Inspect Row to verify Tank & Processor tiles are detected.\n- Click START to cycle and place chemicals automatically.\n- Use Lock Pos (My Pos) & Auto-Reconnect for AFK sessions.\n\nProfile Bar:\n- Save = this account | Set Default = template for new accounts.",
-      "howto_id": "Cara Pakai:\n- Berdiri di atas baris Chemsynth (target y = y kamu + Row Offset Y).\n- Klik Inspect Row untuk memastikan tile Tank & Processor terdeteksi.\n- Klik START untuk memproses dan menaruh chemical otomatis.\n- Gunakan Lock Pos (My Pos) & Auto-Reconnect untuk sesi AFK.\n\nProfile Bar:\n- Save = simpan akun ini | Set Default = template akun baru.",
       "showcase_url": ""
     },
     {
